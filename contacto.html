@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta co Restaurante Sakura. Reserva mesa, consulta o noso horario e localización en Santiago de Compostela.">
+    <meta name="keywords" content="contacto restaurante xaponés, reserva mesa Santiago, localización Sakura, horario restaurante">
+    <title>Contacto - Restaurante Sakura</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Global y Específico -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header id="cabeceira-principal" class="cabeceira">
+        <div class="contedor-cabeceira">
+            <div class="logo">
+                <!-- Bloque do logotipo seguindo o deseño establecido -->
+                <a href="index.html" aria-label="Inicio - Restaurante Sakura">
+                    <span class="logo-icono" aria-hidden="true">
+                        <span class="logo-circulo">
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                        </span>
+                    </span>
+                    <span class="logo-texto">SAKURA</span>
+                </a>
+            </div>
+
+            <nav id="navegacion-principal" class="navegacion" aria-label="Navegación principal">
+                <ul class="menu-navegacion">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="conocenos.html">Coñécenos</a></li>
+                    <li><a href="carta.html">Carta</a></li>
+                    <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button id="boton-menu-mobil" class="boton-menu-mobil" aria-label="Menú de navegación" aria-expanded="false">
+                <span class="icono-menu"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero de página -->
+    <section id="hero-contacto" class="hero-pagina">
+        <div class="hero-pagina-overlay"></div>
+        <div class="hero-pagina-contido">
+            <h1 id="titulo-pagina" class="hero-pagina-titulo">Contacto</h1>
+            <p class="hero-pagina-subtitulo">Visítanos e descobre Sakura</p>
+        </div>
+    </section>
+
+    <!-- Información de Contacto -->
+    <section id="seccion-info-contacto" class="info-contacto">
+        <div class="contedor">
+            <h2 class="sr-only">Información de contacto</h2>
+            <div class="grid-info-contacto">
+                <!-- Localización -->
+                <article id="bloque-localizacion" class="card-info">
+                    <div class="card-info-icono">📍</div>
+                    <h2 class="card-info-titulo">Onde estamos</h2>
+                    <address class="card-info-contido">
+                        <p><strong>Restaurante Sakura</strong></p>
+                        <p>Rúa do Vilar, 42</p>
+                        <p>15705 Santiago de Compostela</p>
+                        <p>A Coruña, Galicia</p>
+                    </address>
+                    <p class="texto-secundario">
+                        Situados no corazón do casco histórico de Santiago de Compostela, a poucos pasos da
+                        Catedral e a Praza do Obradoiro.
+                    </p>
+                </article>
+
+                <!-- Teléfono y email -->
+                <article id="bloque-contacto" class="card-info">
+                    <div class="card-info-icono">📞</div>
+                    <h2 class="card-info-titulo">Contacta connosco</h2>
+                    <div class="card-info-contido">
+                        <p><strong>Teléfono:</strong> <a href="tel:+34981123456">+34 981 123 456</a></p>
+                        <p><strong>WhatsApp:</strong> <a href="tel:+34612345678">+34 612 345 678</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@restaurantesakura.coop">info@restaurantesakura.coop</a></p>
+                        <p><strong>Reservas:</strong> <a href="mailto:reservas@restaurantesakura.coop">reservas@restaurantesakura.coop</a></p>
+                    </div>
+                </article>
+
+                <!-- Horario -->
+                <article id="bloque-horario" class="card-info">
+                    <div class="card-info-icono">🕐</div>
+                    <h2 class="card-info-titulo">Horario</h2>
+                    <div class="card-info-contido">
+                        <p><strong>Comidas</strong></p>
+                        <p>Martes a Domingo: 13:00 - 16:00</p>
+
+                        <p><strong>Ceas</strong></p>
+                        <p>Martes a Sábado: 20:00 - 23:30</p>
+                        <p>Domingos: 20:00 - 23:00</p>
+
+                        <p class="peche-semanal"><strong>Peche semanal:</strong> Luns (excepto festivos)</p>
+                    </div>
+                    <p class="texto-secundario">
+                        Recomendamos reservar mesa con antelación, especialmente en fins de semana.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Chegar -->
+    <section id="seccion-como-chegar" class="como-chegar">
+        <div class="contedor">
+            <h2 id="titulo-como-chegar" class="titulo-seccion">Como chegar</h2>
+
+            <div class="grid-transporte">
+                <article id="transporte-pe" class="card-transporte">
+                    <div class="transporte-icono">🚶</div>
+                    <h3 class="transporte-titulo">A pé</h3>
+                    <p>Desde a Catedral de Santiago: 3 minutos camiñando pola Rúa do Vilar.</p>
+                    <p>Desde a Praza de Galicia: 8 minutos camiñando polo casco histórico.</p>
+                </article>
+
+                <article id="transporte-coche" class="card-transporte">
+                    <div class="transporte-icono">🚗</div>
+                    <h3 class="transporte-titulo">En coche</h3>
+                    <p>Aparcamento público máis próximo: Parking Salgueiriños (600 metros).</p>
+                    <p>Tamén dispoñible: Parking do Auditorio de Galicia (10 minutos a pé).</p>
+                </article>
+
+                <article id="transporte-bus" class="card-transporte">
+                    <div class="transporte-icono">🚌</div>
+                    <h3 class="transporte-titulo">Transporte público</h3>
+                    <p>Liña 6 e 10 de autobús urbano (parada Porta do Camiño).</p>
+                    <p>Estación de autobuses: 15 minutos camiñando.</p>
+                </article>
+
+                <article id="transporte-tren" class="card-transporte">
+                    <div class="transporte-icono">🚂</div>
+                    <h3 class="transporte-titulo">Tren</h3>
+                    <p>Estación de ferrocarril: 20 minutos en transporte público ou 10 minutos en taxi.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section id="seccion-mapa" class="mapa">
+        <div class="contedor">
+            <h2 id="titulo-mapa" class="titulo-seccion">Localización no mapa</h2>
+
+            <div class="mapa-container">
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-8.5466%2C42.8796%2C-8.5436%2C42.8816&layer=mapnik&marker=42.8806%2C-8.5451"
+                    style="width: 100%; height: 450px; border: 0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    title="Mapa de localización do Restaurante Sakura en Santiago de Compostela"
+                    class="mapa-iframe">
+                </iframe>
+            </div>
+
+            <p class="mapa-nota">
+                <a href="https://www.openstreetmap.org/?mlat=42.8806&mlon=-8.5451#map=18/42.8806/-8.5451" target="_blank" rel="noopener noreferrer">
+                    Ver mapa máis grande
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section id="seccion-formulario" class="formulario-seccion">
+        <div class="contedor">
+            <h2 id="titulo-formulario" class="titulo-seccion">Envíanos unha mensaxe</h2>
+            <p class="formulario-intro">
+                Se tes algunha pregunta, queres facer unha reserva ou simplemente desexas saber máis
+                sobre o noso restaurante, non dubides en contactar connosco. Responderemos á túa
+                mensaxe o antes posible.
+            </p>
+
+            <form id="formulario-contacto" class="formulario" novalidate>
+                <!-- Nome -->
+                <div class="campo-formulario">
+                    <label for="nome" class="etiqueta-campo">Nome completo <span class="obrigatorio">*</span></label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        class="input-campo"
+                        placeholder="Introduza o seu nome"
+                        required
+                        aria-required="true"
+                        aria-describedby="erro-nome">
+                    <span id="erro-nome" class="mensaxe-erro" role="alert"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="campo-formulario">
+                    <label for="email" class="etiqueta-campo">Email <span class="obrigatorio">*</span></label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="input-campo"
+                        placeholder="exemplo@correo.com"
+                        required
+                        aria-required="true"
+                        aria-describedby="erro-email">
+                    <span id="erro-email" class="mensaxe-erro" role="alert"></span>
+                </div>
+
+                <!-- Teléfono -->
+                <div class="campo-formulario">
+                    <label for="telefono" class="etiqueta-campo">Teléfono</label>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        class="input-campo"
+                        placeholder="+34 XXX XXX XXX"
+                        aria-describedby="erro-telefono">
+                    <span id="erro-telefono" class="mensaxe-erro" role="alert"></span>
+                </div>
+
+                <!-- Asunto -->
+                <div class="campo-formulario">
+                    <label for="asunto" class="etiqueta-campo">Asunto</label>
+                    <select id="asunto" name="asunto" class="input-campo select-campo">
+                        <option value="">Selecciona unha opción</option>
+                        <option value="reserva">Reserva de mesa</option>
+                        <option value="consulta-menu">Consulta sobre o menú</option>
+                        <option value="evento">Evento privado</option>
+                        <option value="outra">Outra consulta</option>
+                    </select>
+                </div>
+
+                <!-- Mensaxe -->
+                <div class="campo-formulario">
+                    <label for="mensaxe" class="etiqueta-campo">Mensaxe <span class="obrigatorio">*</span></label>
+                    <textarea
+                        id="mensaxe"
+                        name="mensaxe"
+                        class="input-campo textarea-campo"
+                        placeholder="Escribe aquí a túa mensaxe..."
+                        rows="6"
+                        required
+                        aria-required="true"
+                        aria-describedby="erro-mensaxe"></textarea>
+                    <span id="erro-mensaxe" class="mensaxe-erro" role="alert"></span>
+                </div>
+
+                <!-- Número de persoas (opcional, para reservas) -->
+                <div class="campo-formulario">
+                    <label for="num-persoas" class="etiqueta-campo">Número de persoas (se é reserva)</label>
+                    <input
+                        type="number"
+                        id="num-persoas"
+                        name="num-persoas"
+                        class="input-campo"
+                        placeholder="2"
+                        min="1"
+                        max="30">
+                </div>
+
+                <!-- Data preferida -->
+                <div class="campo-formulario">
+                    <label for="data-preferida" class="etiqueta-campo">Data preferida (se é reserva)</label>
+                    <input
+                        type="date"
+                        id="data-preferida"
+                        name="data-preferida"
+                        class="input-campo">
+                </div>
+
+                <!-- Hora preferida -->
+                <div class="campo-formulario">
+                    <label for="hora-preferida" class="etiqueta-campo">Hora preferida (se é reserva)</label>
+                    <input
+                        type="time"
+                        id="hora-preferida"
+                        name="hora-preferida"
+                        class="input-campo">
+                </div>
+
+                <!-- Política de privacidade -->
+                <div class="campo-formulario campo-checkbox">
+                    <label class="checkbox-label">
+                        <input
+                            type="checkbox"
+                            id="privacidade"
+                            name="privacidade"
+                            class="checkbox-input"
+                            required
+                            aria-required="true"
+                            aria-describedby="erro-privacidade">
+                        <span class="checkbox-texto">
+                            Acepto a política de privacidade e protección de datos <span class="obrigatorio">*</span>
+                        </span>
+                    </label>
+                    <span id="erro-privacidade" class="mensaxe-erro" role="alert"></span>
+                </div>
+
+                <!-- Botón enviar -->
+                <div class="campo-formulario">
+                    <button type="submit" class="boton boton-primario-grande">Enviar mensaxe</button>
+                </div>
+
+                <!-- Mensaxe de éxito/erro -->
+                <div id="mensaxe-resposta" class="mensaxe-resposta" role="status" aria-live="polite"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Información Adicional -->
+    <section id="seccion-info-adicional" class="info-adicional">
+        <div class="contedor">
+            <h2 class="sr-only">Información adicional</h2>
+            <div class="grid-info-adicional">
+                <article id="eventos-privados" class="card-info-adicional">
+                    <div class="card-icono-adicional">🎉</div>
+                    <h3 class="card-titulo-adicional">Eventos Privados</h3>
+                    <p>
+                        Organizamos eventos privados, celebracións e ceas de empresa. Dispoñemos dun salón
+                        privado con capacidade para ata 30 persoas.
+                    </p>
+                    <p><strong>Contacto:</strong> <a href="mailto:eventos\.coop">eventos\.coop</a></p>
+                    <p><strong>Teléfono:</strong> <a href="tel:+34981123457">+34 981 123 457</a></p>
+                </article>
+
+                <article id="catering" class="card-info-adicional">
+                    <div class="card-icono-adicional">🍱</div>
+                    <h3 class="card-titulo-adicional">Servizo de Catering</h3>
+                    <p>
+                        Levamos a experiencia Sakura ao teu evento. Servizo de catering para eventos
+                        corporativos e celebracións especiais.
+                    </p>
+                    <p><strong>Consultas:</strong> <a href="mailto:catering\.coop">catering\.coop</a></p>
+                </article>
+
+                <article id="tarxetas-regalo" class="card-info-adicional">
+                    <div class="card-icono-adicional">🎁</div>
+                    <h3 class="card-titulo-adicional">Tarxetas Regalo</h3>
+                    <p>
+                        Dispoñibles tarxetas regalo para que compartas a experiencia Sakura cos teus
+                        seres queridos. Pregunta na recepción ou solicítaa por email.
+                    </p>
+                    <p><strong>Info:</strong> <a href="mailto:info\.coop">info\.coop</a></p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="pe-de-paxina" class="footer">
+        <div class="contedor-footer">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo e descripción -->
+                <div class="footer-columna">
+                    <div class="footer-logo">
+                        <span class="logo-texto">SAKURA</span>
+                    </div>
+                    <p class="footer-descripcion">
+                        A esencia do Xapón en cada prato.
+                        Tradición e excelencia desde 2010.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Enlaces</h3>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="conocenos.html">Coñécenos</a></li>
+                        <li><a href="carta.html">Carta</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Contacto</h3>
+                    <address class="footer-endereco">
+                        <p>Rúa do Vilar, 42</p>
+                        <p>15705 Santiago de Compostela</p>
+                        <p>Teléfono: <a href="tel:+34981123456">+34 981 123 456</a></p>
+                        <p>Email: <a href="mailto:info\.coop">info\.coop</a></p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Horario -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Horario</h3>
+                    <div class="footer-horario">
+                        <p><strong>Comidas:</strong> 13:00 - 16:00</p>
+                        <p><strong>Ceas:</strong> 20:00 - 23:30</p>
+                        <p><strong>Peche:</strong> Luns</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Separador -->
+            <div class="footer-separador"></div>
+
+            <!-- Copyright e autor -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 Restaurante Sakura. Todos os dereitos reservados.</p>
+                <p class="footer-autor">Desenvolvido por <strong>Alexandre Pereira Pérez</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/validacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurante Sakura - A esencia do Xapón en cada prato. Restaurante xaponés en Santiago de Compostela con sushi artesanal e ingredientes de calidade.">
+    <meta name="keywords" content="restaurante xaponés Santiago, sushi Santiago de Compostela, comida xaponesa Galicia, Sakura restaurante">
+    <title>Sakura - Restaurante Xaponés en Santiago de Compostela</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Global y Específico -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/estilos_index.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header id="cabeceira-principal" class="cabeceira">
+        <div class="contedor-cabeceira">
+            <div class="logo">
+                <!-- Bloque do logotipo seguindo o deseño establecido -->
+                <a href="index.html" aria-label="Inicio - Restaurante Sakura">
+                    <span class="logo-icono" aria-hidden="true">
+                        <span class="logo-circulo">
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                        </span>
+                    </span>
+                    <span class="logo-texto">SAKURA</span>
+                </a>
+            </div>
+
+            <nav id="navegacion-principal" class="navegacion" aria-label="Navegación principal">
+                <ul class="menu-navegacion">
+                    <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+                    <li><a href="conocenos.html">Coñécenos</a></li>
+                    <li><a href="carta.html">Carta</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button id="boton-menu-mobil" class="boton-menu-mobil" aria-label="Menú de navegación" aria-expanded="false">
+                <span class="icono-menu"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección Hero/Presentación -->
+    <section id="seccion-hero" class="hero">
+        <div class="hero-fondo">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-contido">
+            <h1 id="titulo-principal" class="hero-titulo">
+                Benvido a Sakura
+                <span class="hero-subtitulo-kanji">桜</span>
+            </h1>
+            <p class="hero-subtitulo">A esencia do Xapón en cada prato</p>
+            <p class="hero-descripcion">
+                Sabores auténticos, tradición e arte culinario xaponés no corazón de Galicia
+            </p>
+
+            <div class="hero-accions">
+                <a href="carta.html" class="boton boton-primario" title="Descubre os nosos pratos de sushi e especialidades xaponesas">Ver a nosa carta</a>
+                <a href="contacto.html#formulario-reserva" class="boton boton-secundario" title="Reserva a túa mesa no noso restaurante">Reservar mesa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Benvida -->
+    <section id="seccion-benvida" class="benvida">
+        <div class="contedor">
+            <h2 id="titulo-benvida" class="titulo-seccion">
+                Onde a tradición encontra a modernidade
+            </h2>
+
+            <div class="benvida-contido">
+                <p class="texto-principal">
+                    No Restaurante Sakura, levamos máis de 15 anos compartindo a paixón pola gastronomía xaponesa.
+                    O noso compromiso coa calidade, o respecto polos ingredientes e a dedicación ao detalle fan de
+                    cada visita unha experiencia inolvidable.
+                </p>
+
+                <p class="texto-secundario">
+                    Inspirados nos principios do wabi-sabi e guiados pola filosofía de que a verdadeira beleza
+                    reside na simplicidade, ofrecemos unha selección de pratos elaborados con técnica depurada
+                    e ingredientes de primeira calidade.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Destacados -->
+    <section id="seccion-destacados" class="destacados">
+        <div class="contedor">
+            <h2 id="titulo-destacados" class="titulo-seccion">
+                O noso mellor
+            </h2>
+
+            <div class="grid-destacados">
+                <!-- Card 1: Sushi Artesanal -->
+                <article id="destacado-sushi" class="card-destacado">
+                    <div class="card-icono">
+                        <span class="emoji-icono" role="img" aria-label="Sushi">🍣</span>
+                    </div>
+                    <h3 class="card-titulo">Sushi Artesanal</h3>
+                    <p class="card-descripcion">
+                        Elaborado diariamente co peixe máis fresco.
+                        Cada peza é unha obra de arte culinaria.
+                    </p>
+                </article>
+
+                <!-- Card 2: Ingredientes Selectos -->
+                <article id="destacado-ingredientes" class="card-destacado">
+                    <div class="card-icono">
+                        <span class="emoji-icono" role="img" aria-label="Mar">🌊</span>
+                    </div>
+                    <h3 class="card-titulo">Ingredientes Selectos</h3>
+                    <p class="card-descripcion">
+                        Peixe de lonxas galegas e nórdicas,
+                        arroz xaponés premium e verduras de proximidade.
+                    </p>
+                </article>
+
+                <!-- Card 3: Experiencia Única -->
+                <article id="destacado-experiencia" class="card-destacado">
+                    <div class="card-icono">
+                        <span class="emoji-icono" role="img" aria-label="Lámpara">🏮</span>
+                    </div>
+                    <h3 class="card-titulo">Experiencia Única</h3>
+                    <p class="card-descripcion">
+                        Ambiente acolledor que combina a estética
+                        tradicional xaponesa co confort moderno.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Chamada á Acción -->
+    <section id="seccion-cta" class="cta">
+        <div class="contedor-cta">
+            <h2 id="titulo-cta" class="cta-titulo">Descobre a autenticidade da cociña xaponesa</h2>
+            <p class="cta-texto">Visítanos e vive unha experiencia gastronómica única</p>
+            <a href="contacto.html" class="boton boton-primario-grande" title="Ponte en contacto connosco para reservas e consultas">Contacta connosco</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="pe-de-paxina" class="footer">
+        <div class="contedor-footer">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo e descripción -->
+                <div class="footer-columna">
+                    <div class="footer-logo">
+                        <span class="logo-texto">SAKURA</span>
+                    </div>
+                    <p class="footer-descripcion">
+                        A esencia do Xapón en cada prato.
+                        Tradición e excelencia desde 2010.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Enlaces</h3>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="conocenos.html">Coñécenos</a></li>
+                        <li><a href="carta.html">Carta</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Contacto</h3>
+                    <address class="footer-endereco">
+                        <p>Rúa do Vilar, 42</p>
+                        <p>15705 Santiago de Compostela</p>
+                        <p>Teléfono: <a href="tel:+34981123456">+34 981 123 456</a></p>
+                        <p>Email: <a href="mailto:info@restaurantesakura.coop">info@restaurantesakura.coop</a></p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Horario -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Horario</h3>
+                    <div class="footer-horario">
+                        <p><strong>Comidas:</strong> 13:00 - 16:00</p>
+                        <p><strong>Ceas:</strong> 20:00 - 23:30</p>
+                        <p><strong>Peche:</strong> Luns</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Separador -->
+            <div class="footer-separador"></div>
+
+            <!-- Copyright e autor -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 Restaurante Sakura. Todos os dereitos reservados.</p>
+                <p class="footer-autor">Desenvolvido por <strong>Alexandre Pereira Pérez</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+/* ============================================
+   RESTAURANTE SAKURA - ESTILOS PÁXINA CARTA
+   ============================================ */
+
+/* ============================================
+   1. HERO DE PÁXINA
+   ============================================ */
+.hero-pagina {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-negro) 0%, #2A2A2A 100%);
+  overflow: hidden;
+}
+
+.hero-pagina-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.9) 0%,
+    rgba(196, 30, 58, 0.4) 100%
+  );
+}
+
+.hero-pagina-contido {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: var(--spacing-xl) var(--spacing-md);
+  color: var(--color-branco);
+}
+
+.hero-pagina-titulo {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-branco);
+}
+
+.hero-pagina-subtitulo {
+  font-size: 1.5rem;
+  font-family: var(--font-titulos);
+  font-weight: 600;
+  color: var(--color-beixe);
+  opacity: 0.95;
+}
+
+/* ============================================
+   2. INTRODUCIÓN DA CARTA
+   ============================================ */
+.introduccion-carta {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--color-fondo-principal);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.texto-intro-carta {
+  text-align: center;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--color-texto-secundario);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   3. SECCIÓNS DO MENÚ
+   ============================================ */
+.seccion-menu {
+  padding: var(--spacing-xxl) 0;
+}
+
+.seccion-menu.aperitivos {
+  background-color: var(--color-fondo-principal);
+}
+
+.seccion-menu.sushi {
+  background-color: var(--color-fondo-alternativo);
+}
+
+.seccion-menu.sobremesas {
+  background-color: var(--color-fondo-principal);
+}
+
+.emoji-titulo {
+  font-size: 2.5rem;
+  margin-right: var(--spacing-sm);
+  display: inline-block;
+}
+
+/* ============================================
+   4. GRADE DE PRATOS
+   ============================================ */
+.grid-pratos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+/* ============================================
+   5. TARXETA DE PRATO
+   ============================================ */
+.card-prato {
+  background-color: var(--color-branco);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--sombra-sutil);
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-prato:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--sombra-profunda);
+}
+
+.card-prato.destacado {
+  border: 2px solid var(--color-acento-primario);
+}
+
+/* Imaxe do prato */
+.prato-imaxe-wrapper {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  background-color: var(--color-fondo-alternativo);
+}
+
+.prato-imaxe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-lenta);
+}
+
+.card-prato:hover .prato-imaxe {
+  transform: scale(1.05);
+}
+
+/* Contido do prato */
+.prato-contido {
+  padding: var(--spacing-md);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.prato-cabeceira {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--spacing-xs);
+}
+
+.prato-nome {
+  font-size: 1.5rem;
+  color: var(--color-texto-principal);
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.prato-prezo {
+  font-size: 1.5rem;
+  font-family: var(--font-titulos);
+  font-weight: 700;
+  color: var(--color-acento-primario);
+  margin-left: var(--spacing-sm);
+}
+
+.prato-nome-xapones {
+  font-size: 0.95rem;
+  color: var(--color-acento-secundario);
+  margin-bottom: var(--spacing-sm);
+  font-weight: 400;
+}
+
+.prato-descripcion {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-texto-secundario);
+  margin-bottom: var(--spacing-md);
+  flex: 1;
+}
+
+/* Etiquetas do prato */
+.prato-etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-top: auto;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  background-color: var(--color-fondo-alternativo);
+  color: var(--color-texto-secundario);
+  font-size: 0.875rem;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.etiqueta.vexetariano {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.etiqueta.sen-glute {
+  background-color: #FFF3E0;
+  color: #E65100;
+}
+
+.etiqueta.picante {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+.etiqueta.premium {
+  background-color: #FFF8E1;
+  color: #F57C00;
+  font-weight: 600;
+}
+
+/* ============================================
+   6. SECCIÓN DE VÍDEO
+   ============================================ */
+.video-seccion {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-negro);
+  color: var(--color-branco);
+}
+
+.video-seccion .titulo-seccion {
+  color: var(--color-branco);
+}
+
+.video-seccion .titulo-seccion::after {
+  background: linear-gradient(90deg,
+    transparent 0%,
+    var(--color-branco) 50%,
+    transparent 100%);
+}
+
+.video-intro {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-xl);
+  color: var(--color-beixe);
+  opacity: 0.9;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 56.25%; /* Proporción 16:9 */
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--sombra-profunda);
+}
+
+.video-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ============================================
+   7. NOTA DE ALÉRXENOS
+   ============================================ */
+.alerxenos {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--color-fondo-alternativo);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.texto-alerxenos {
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-texto-secundario);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.texto-alerxenos strong {
+  color: var(--color-texto-principal);
+  font-weight: 600;
+}
+
+/* ============================================
+   8. RESPONSIVE - TABLET
+   ============================================ */
+@media (max-width: 768px) {
+  .grid-pratos {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .prato-imaxe-wrapper {
+    height: 220px;
+  }
+
+  .emoji-titulo {
+    font-size: 2rem;
+  }
+
+  .prato-nome {
+    font-size: 1.375rem;
+  }
+
+  .prato-prezo {
+    font-size: 1.375rem;
+  }
+
+  .video-container {
+    max-width: 100%;
+  }
+}
+
+/* ============================================
+   9. RESPONSIVE - MÓBIL
+   ============================================ */
+@media (max-width: 480px) {
+  .prato-imaxe-wrapper {
+    height: 200px;
+  }
+
+  .emoji-titulo {
+    font-size: 1.75rem;
+    margin-right: var(--spacing-xs);
+  }
+
+  .prato-contido {
+    padding: var(--spacing-sm);
+  }
+
+  .prato-nome {
+    font-size: 1.25rem;
+  }
+
+  .prato-prezo {
+    font-size: 1.25rem;
+  }
+
+  .prato-descripcion {
+    font-size: 0.95rem;
+  }
+
+  .etiqueta {
+    font-size: 0.8125rem;
+    padding: 0.25rem 0.625rem;
+  }
+}

@@ -1,0 +1,429 @@
+/* ============================================
+   RESTAURANTE SAKURA - ESTILOS PÁXINA COÑÉCENOS
+   ============================================ */
+
+/* ============================================
+   1. HERO DE PÁXINA
+   ============================================ */
+.hero-pagina {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-negro) 0%, #2A2A2A 100%);
+  overflow: hidden;
+}
+
+.hero-pagina-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.9) 0%,
+    rgba(196, 30, 58, 0.4) 100%
+  );
+}
+
+.hero-pagina-contido {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: var(--spacing-xl) var(--spacing-md);
+  color: var(--color-branco);
+}
+
+.hero-pagina-titulo {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-branco);
+}
+
+.hero-pagina-subtitulo {
+  font-size: 1.5rem;
+  font-family: var(--font-titulos);
+  font-weight: 600;
+  color: var(--color-beixe);
+  opacity: 0.95;
+}
+
+/* ============================================
+   2. SECCIÓN HISTORIA
+   ============================================ */
+.historia {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-fondo-principal);
+}
+
+.historia-contido {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.historia-texto {
+  text-align: center;
+}
+
+.texto-destacado {
+  font-size: 1.375rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-texto-principal);
+  font-weight: 600;
+}
+
+.historia-texto p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-texto-secundario);
+}
+
+.historia-texto strong {
+  color: var(--color-texto-principal);
+  font-weight: 600;
+}
+
+/* ============================================
+   3. SECCIÓN COMEZOS
+   ============================================ */
+.comezos {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--color-fondo-alternativo);
+}
+
+.bloque-contido {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.subtitulo-seccion {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-texto-principal);
+}
+
+.bloque-contido p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-texto-secundario);
+}
+
+.bloque-contido strong {
+  color: var(--color-acento-primario);
+  font-weight: 600;
+}
+
+/* ============================================
+   4. SECCIÓN FILOSOFÍA
+   ============================================ */
+.filosofia {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-fondo-principal);
+}
+
+.filosofia-intro {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-xl);
+  color: var(--color-texto-secundario);
+}
+
+.grid-filosofia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.card-filosofia {
+  background-color: var(--color-fondo-alternativo);
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  border-left: 4px solid var(--color-acento-primario);
+  transition: all var(--transition-normal);
+}
+
+.card-filosofia:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--sombra-profunda);
+  border-left-width: 6px;
+}
+
+.card-filosofia-cabeceira {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--spacing-sm);
+}
+
+.card-filosofia-titulo {
+  font-size: 1.75rem;
+  color: var(--color-texto-principal);
+  margin-bottom: 0;
+}
+
+.card-filosofia-kanji {
+  font-size: 1.5rem;
+  color: var(--color-acento-secundario);
+  font-weight: 400;
+}
+
+.card-filosofia-subtitulo {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-acento-primario);
+  margin-bottom: var(--spacing-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-filosofia-descripcion {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-texto-secundario);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   5. SECCIÓN EQUIPO
+   ============================================ */
+.equipo {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--color-fondo-alternativo);
+}
+
+/* ============================================
+   6. SECCIÓN INGREDIENTES
+   ============================================ */
+.ingredientes {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-fondo-principal);
+}
+
+.ingredientes-contido {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.texto-destacado-secundario {
+  text-align: center;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-acento-primario);
+  font-weight: 600;
+}
+
+.kanji-inline {
+  font-size: 2rem;
+  color: var(--color-acento-secundario);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.ingredientes-contido p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-texto-secundario);
+}
+
+/* ============================================
+   7. SECCIÓN RECOÑECEMENTOS
+   ============================================ */
+.reconecementos {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--color-fondo-alternativo);
+}
+
+.reconecementos-intro {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-xl);
+  color: var(--color-texto-secundario);
+}
+
+.grid-reconecementos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.card-premio {
+  background-color: var(--color-branco);
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: var(--sombra-sutil);
+  transition: all var(--transition-normal);
+}
+
+.card-premio:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--sombra-profunda);
+}
+
+.premio-icono {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.premio-titulo {
+  font-size: 1.25rem;
+  color: var(--color-texto-principal);
+  margin-bottom: var(--spacing-xs);
+}
+
+.premio-fonte {
+  font-size: 1rem;
+  color: var(--color-acento-primario);
+  font-weight: 600;
+  margin-bottom: var(--spacing-xs);
+}
+
+.premio-anos {
+  font-size: 0.875rem;
+  color: var(--color-texto-secundario);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   8. SECCIÓN FUTURO
+   ============================================ */
+.futuro {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--color-fondo-principal);
+}
+
+.bloque-contido-centro {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.bloque-contido-centro p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-texto-secundario);
+}
+
+.texto-agradecemento {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-acento-primario);
+  margin-top: var(--spacing-lg);
+}
+
+/* ============================================
+   9. CTA ADICIONAL
+   ============================================ */
+.cta-botóns {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: var(--spacing-lg);
+}
+
+.boton-secundario-grande {
+  padding: 1.25rem 3rem;
+  font-size: 1.125rem;
+  background-color: transparent;
+  color: var(--color-branco);
+  border: 2px solid var(--color-branco);
+  border-radius: 4px;
+  font-family: var(--font-titulos);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.boton-secundario-grande:hover {
+  background-color: var(--color-branco);
+  color: var(--color-negro);
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-profunda);
+}
+
+/* ============================================
+   10. RESPONSIVE - TABLET
+   ============================================ */
+@media (max-width: 768px) {
+  .hero-pagina {
+    min-height: 35vh;
+  }
+
+  .hero-pagina-titulo {
+    font-size: 2.5rem;
+  }
+
+  .hero-pagina-subtitulo {
+    font-size: 1.25rem;
+  }
+
+  .texto-destacado {
+    font-size: 1.25rem;
+  }
+
+  .grid-filosofia {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-reconecementos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta-botóns {
+    flex-direction: column;
+  }
+
+  .cta-botóns .boton {
+    width: 100%;
+  }
+}
+
+/* ============================================
+   11. RESPONSIVE - MÓBIL
+   ============================================ */
+@media (max-width: 480px) {
+  .hero-pagina-titulo {
+    font-size: 2rem;
+  }
+
+  .hero-pagina-subtitulo {
+    font-size: 1.125rem;
+  }
+
+  .subtitulo-seccion {
+    font-size: 1.75rem;
+  }
+
+  .texto-destacado {
+    font-size: 1.125rem;
+  }
+
+  .card-filosofia-titulo {
+    font-size: 1.5rem;
+  }
+
+  .card-filosofia-kanji {
+    font-size: 1.25rem;
+  }
+
+  .grid-reconecementos {
+    grid-template-columns: 1fr;
+  }
+
+  .kanji-inline {
+    font-size: 1.5rem;
+  }
+}

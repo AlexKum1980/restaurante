@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre a nosa carta de sushi artesanal, aperitivos e sobremesas xaponesas. Restaurante Sakura en Santiago de Compostela.">
+    <meta name="keywords" content="carta restaurante xaponés, sushi Santiago, menu xaponés, nigiri, maki, temaki">
+    <title>A Nosa Carta - Restaurante Sakura</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Global y Específico -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/carta.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header id="cabeceira-principal" class="cabeceira">
+        <div class="contedor-cabeceira">
+            <div class="logo">
+                <!-- Bloque do logotipo seguindo o deseño establecido -->
+                <a href="index.html" aria-label="Inicio - Restaurante Sakura">
+                    <span class="logo-icono" aria-hidden="true">
+                        <span class="logo-circulo">
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                            <span class="logo-petalo"></span>
+                        </span>
+                    </span>
+                    <span class="logo-texto">SAKURA</span>
+                </a>
+            </div>
+
+            <nav id="navegacion-principal" class="navegacion" aria-label="Navegación principal">
+                <ul class="menu-navegacion">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="conocenos.html">Coñécenos</a></li>
+                    <li><a href="carta.html" class="activo" aria-current="page">Carta</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button id="boton-menu-mobil" class="boton-menu-mobil" aria-label="Menú de navegación" aria-expanded="false">
+                <span class="icono-menu"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero de página -->
+    <section id="hero-carta" class="hero-pagina">
+        <div class="hero-pagina-overlay"></div>
+        <div class="hero-pagina-contido">
+            <h1 id="titulo-pagina" class="hero-pagina-titulo">A Nosa Carta</h1>
+            <p class="hero-pagina-subtitulo">Sabores auténticos da cociña xaponesa</p>
+        </div>
+    </section>
+
+    <!-- Introducción -->
+    <div id="seccion-introduccion-carta" class="introduccion-carta">
+        <div class="contedor">
+            <p class="texto-intro-carta">
+                O noso sushi está elaborado con arroz de primeira calidade, vinagre de arroz de sake, e peixe fresco de orixe certificada.
+                Todos os pratos van acompañados de wasabi, xenxibre encurtido (gari) e salsa de soia.
+            </p>
+        </div>
+    </div>
+
+    <!-- APERITIVOS -->
+    <section id="seccion-aperitivos" class="seccion-menu aperitivos">
+        <div class="contedor">
+            <h2 id="titulo-aperitivos" class="titulo-seccion">
+                <span class="emoji-titulo" role="img" aria-label="Aperitivos">🍱</span>
+                Aperitivos
+            </h2>
+
+            <div class="grid-pratos">
+                <!-- Edamame -->
+                <article id="prato-edamame" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/aperitivos/edamame.jpg" alt="Bol de edamame ao vapor sobre bandexa negra" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Edamame</h3>
+                            <span class="prato-prezo">4,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">枝豆 (えだまめ)</p>
+                        <p class="prato-descripcion">
+                            Vaiñas de soia verde cociñadas ao vapor e salpimentadas con sal de mar.
+                            Un aperitivo tradicional xaponés, lixeiro e nutritivo, perfecto para compartir.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta vexetariano">🌱 Vexetariano</span>
+                            <span class="etiqueta sen-glute">🌾 Sen glute</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Gyoza -->
+                <article id="prato-gyoza" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/aperitivos/gyoza.jpg" alt="Gyozas crocantes servidas con pauciños xaponeses" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Gyoza</h3>
+                            <span class="prato-prezo">6,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">餃子 (ぎょうざ)</p>
+                        <p class="prato-descripcion">
+                            Empanadillas xaponesas recheas de carne de porco, col, xenxibre e alho, salteadas ata
+                            conseguir unha base cruxente. Acompañadas de salsa de soia e vinagre.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🥟 6 unidades</span>
+                            <span class="etiqueta picante">🌶️ Levemente picante</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Takoyaki -->
+                <article id="prato-takoyaki" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/aperitivos/takoyaki.jpg" alt="Takoyaki recén feito con salsa e katsuobushi" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Takoyaki</h3>
+                            <span class="prato-prezo">7,00 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">たこ焼き</p>
+                        <p class="prato-descripcion">
+                            Bolas de masa de fariña de trigo con anacos de polbo no interior, cociñadas nunha prancha especial.
+                            Cubertas con salsa takoyaki, maionesa xaponesa, alga nori e katsuobushi.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🐙 6 unidades</span>
+                            <span class="etiqueta">🌊 Especialidade de Osaka</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUSHI (Prato Principal) -->
+    <section id="seccion-sushi" class="seccion-menu sushi">
+        <div class="contedor">
+            <h2 id="titulo-sushi" class="titulo-seccion">
+                <span class="emoji-titulo" role="img" aria-label="Sushi">🍣</span>
+                Prato Principal: Sushi
+            </h2>
+
+            <div class="grid-pratos">
+                <!-- Nigiri de Salmón -->
+                <article id="prato-nigiri-samon" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/nigiri_samon.jpg" alt="Nigiri de salmón con arroz brillante sobre táboa de bambú" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Nigiri de Salmón</h3>
+                            <span class="prato-prezo">12,00 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">サーモン握り</p>
+                        <p class="prato-descripcion">
+                            Lámina de salmón fresco de Noruega sobre cama de arroz de sushi prensado á man.
+                            Sabor suave e textura melosa.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 8 pezas</span>
+                            <span class="etiqueta">🐟 Salmón noruegués</span>
+                            <span class="etiqueta">🌊 Rico en omega-3</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Nigiri de Atún -->
+                <article id="prato-nigiri-atun" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/nigiri_atun.jpg" alt="Nigiri de atún vermello servido sobre prato escuro" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Nigiri de Atún</h3>
+                            <span class="prato-prezo">14,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">マグロ握り</p>
+                        <p class="prato-descripcion">
+                            Selectas láminas de atún vermello (akami) sobre arroz de sushi.
+                            Sabor intenso e textura firme característica deste pescado de primeira calidade.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 8 pezas</span>
+                            <span class="etiqueta">🐟 Atún vermello</span>
+                            <span class="etiqueta premium">⭐ Premium</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Maki California -->
+                <article id="prato-maki-california" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/maki_california.jpg" alt="Rolo California con sementes de sésamo e aguacate" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Maki California</h3>
+                            <span class="prato-prezo">10,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">カリフォルニアロール</p>
+                        <p class="prato-descripcion">
+                            Roll invertido con arroz por fóra, recheo de cangrexo, aguacate, cogombro e salsa de maionesa.
+                            Cuberto con sésamo torrado.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 8 pezas</span>
+                            <span class="etiqueta">🥑 Con aguacate</span>
+                            <span class="etiqueta">🦀 Cangrexo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Maki Spicy Tuna -->
+                <article id="prato-maki-picante" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/maki_picante.jpg" alt="Makis picantes cubertos con salsa cremosa" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Maki Spicy Tuna</h3>
+                            <span class="prato-prezo">11,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">スパイシーツナロール</p>
+                        <p class="prato-descripcion">
+                            Maki roll con atún picado mesturado con maionesa picante e salsa sriracha, acompañado de cogombro.
+                            Roll envolvente con alga nori e arroz por fóra.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 8 pezas</span>
+                            <span class="etiqueta picante">🌶️ Picante medio</span>
+                            <span class="etiqueta">🐟 Atún fresco</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Temaki Mixto -->
+                <article id="prato-temaki-mixto" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/temaki_mixto.jpg" alt="Temaki mixto cun soporte metálico" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Temaki Mixto</h3>
+                            <span class="prato-prezo">9,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">ミックス手巻き</p>
+                        <p class="prato-descripcion">
+                            Cono de alga nori recheo de arroz de sushi, salmón, atún, aguacate, cogombro e queixo crema.
+                            Servido en forma de cono, ao estilo hand-roll.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 2 unidades</span>
+                            <span class="etiqueta">🎨 Variedade de ingredientes</span>
+                            <span class="etiqueta">✋ Para comer coa man</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Dragon Roll -->
+                <article id="prato-dragon-roll" class="card-prato destacado">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/pratos_principais/dragon_roll.jpg" alt="Dragon roll con aguacate laminado e salsa unagi" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Uramaki Dragon Roll</h3>
+                            <span class="prato-prezo">15,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">ドラゴンロール</p>
+                        <p class="prato-descripcion">
+                            Espectacular roll con recheo de langostino empanado en tempura, aguacate e maionesa,
+                            cuberto con finas láminas de aguacate que simulan as escamas dun dragón.
+                            Finalizado con salsa teriyaki e sésamo.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍣 8 pezas</span>
+                            <span class="etiqueta">🦐 Langostino tempura</span>
+                            <span class="etiqueta">🐉 Presentación premium</span>
+                            <span class="etiqueta premium">⭐ Especialidade da casa</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- VÍDEO -->
+    <section id="seccion-video" class="video-seccion">
+        <div class="contedor">
+            <h2 id="titulo-video" class="titulo-seccion">A Arte do Sushi</h2>
+            <p class="video-intro">Descubre a técnica e a presentación artística do nigiri: onde a destreza encontra a beleza</p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/ki2bMjRvImU?si=a_hCm0wexjEtnTcA"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                    class="video-iframe">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBREMESAS -->
+    <section id="seccion-sobremesas" class="seccion-menu sobremesas">
+        <div class="contedor">
+            <h2 id="titulo-sobremesas" class="titulo-seccion">
+                <span class="emoji-titulo" role="img" aria-label="Sobremesas">🍡</span>
+                Sobremesas
+            </h2>
+
+            <div class="grid-pratos">
+                <!-- Mochi -->
+                <article id="prato-mochi" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/sobremesas/mochi.jpg" alt="Mochis artesáns de té verde e fresa" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Mochi</h3>
+                            <span class="prato-prezo">5,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">餅 (もち)</p>
+                        <p class="prato-descripcion">
+                            Bolas de masa de arroz glutinoso recheas de pasta de alubias doces (anko) ou xeado.
+                            Textura suave e masticable. Selección de 3 sabores: té verde matcha, fresa e manga.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🍡 3 unidades</span>
+                            <span class="etiqueta vexetariano">🌱 Vexetariano</span>
+                            <span class="etiqueta">🍨 Recheo de xeado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Dorayaki -->
+                <article id="prato-dorayaki" class="card-prato">
+                    <div class="prato-imaxe-wrapper">
+                        <img src="img/sobremesas/dorayaki.jpg" alt="Dorayaki con recheo de anko sobre prato branco" class="prato-imaxe">
+                    </div>
+                    <div class="prato-contido">
+                        <div class="prato-cabeceira">
+                            <h3 class="prato-nome">Dorayaki</h3>
+                            <span class="prato-prezo">4,50 €</span>
+                        </div>
+                        <p class="prato-nome-xapones">どら焼き</p>
+                        <p class="prato-descripcion">
+                            Dúas tortitas esponxosas de estilo pancake xaponés recheas de anko (pasta de alubias vermellas doces).
+                            Sobremesa tradicional e recoñecible, popularizada polo personaxe Doraemon.
+                        </p>
+                        <div class="prato-etiquetas">
+                            <span class="etiqueta">🥞 2 unidades</span>
+                            <span class="etiqueta vexetariano">🌱 Vexetariano</span>
+                            <span class="etiqueta">🍯 Doce tradicional</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nota de Alérxenos -->
+    <div id="seccion-alerxenos" class="alerxenos">
+        <div class="contedor">
+            <p class="texto-alerxenos">
+                <strong>Nota sobre alérxenos:</strong> Todos os nosos pratos poden conter alérxenos.
+                Consulte co noso persoal se ten algunha alerxia ou intolerancia alimentaria.
+                Os pratos de sushi conteñen peixe cru.
+            </p>
+        </div>
+    </div>
+
+    <!-- Sección CTA -->
+    <section id="seccion-cta-carta" class="cta">
+        <div class="contedor-cta">
+            <h2 id="titulo-cta-carta" class="cta-titulo">Reserva a túa mesa</h2>
+            <p class="cta-texto">Descubre todos estes sabores na túa próxima visita</p>
+            <a href="contacto.html" class="boton boton-primario-grande" title="Contacta connosco e reserva a túa mesa">Reservar agora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="pe-de-paxina" class="footer">
+        <div class="contedor-footer">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo e descripción -->
+                <div class="footer-columna">
+                    <div class="footer-logo">
+                        <span class="logo-texto">SAKURA</span>
+                    </div>
+                    <p class="footer-descripcion">
+                        A esencia do Xapón en cada prato.
+                        Tradición e excelencia desde 2010.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Enlaces</h3>
+                    <ul class="footer-enlaces">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="conocenos.html">Coñécenos</a></li>
+                        <li><a href="carta.html">Carta</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Contacto</h3>
+                    <address class="footer-endereco">
+                        <p>Rúa do Vilar, 42</p>
+                        <p>15705 Santiago de Compostela</p>
+                        <p>Teléfono: <a href="tel:+34981123456">+34 981 123 456</a></p>
+                        <p>Email: <a href="mailto:info@restaurantesakura.coop">info@restaurantesakura.coop</a></p>
+                    </address>
+                </div>
+
+                <!-- Columna 4: Horario -->
+                <div class="footer-columna">
+                    <h3 class="footer-titulo">Horario</h3>
+                    <div class="footer-horario">
+                        <p><strong>Comidas:</strong> 13:00 - 16:00</p>
+                        <p><strong>Ceas:</strong> 20:00 - 23:30</p>
+                        <p><strong>Peche:</strong> Luns</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Separador -->
+            <div class="footer-separador"></div>
+
+            <!-- Copyright e autor -->
+            <div class="footer-copyright">
+                <p>&copy; 2025 Restaurante Sakura. Todos os dereitos reservados.</p>
+                <p class="footer-autor">Desenvolvido por <strong>Alexandre Pereira Pérez</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
